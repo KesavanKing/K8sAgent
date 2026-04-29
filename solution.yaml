@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: kubernetes-monitoring-agent
+  version: 1.0.0
+  description: AI agent that monitors Kubernetes cluster events, detects errors, and autonomously attempts to resolve them.
+
+assets:
+  - ref: ./assets/kubernetes-monitor-agent/asset.yaml
